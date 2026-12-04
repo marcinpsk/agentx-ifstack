@@ -2,6 +2,19 @@
 
 <!-- version list -->
 
+## v0.2.13 (2026-12-04)
+
+### Bug Fixes
+
+- **deps**: Bump EmbarkStudios/cargo-deny-action from 2.1.3 to 2.1.4
+  ([#68](https://github.com/marcinpsk/agentx-ifstack/pull/68),
+  [`7ccb936`](https://github.com/marcinpsk/agentx-ifstack/commit/7ccb936cb9c1b78122d3ecbdb42f444bf8a6f4e4))
+
+- **deps**: Bump zizmorcore/zizmor-action from 0.8.1 to 0.9.2
+  ([#69](https://github.com/marcinpsk/agentx-ifstack/pull/69),
+  [`d4712ce`](https://github.com/marcinpsk/agentx-ifstack/commit/d4712ce260f258d01f52c5d1b994f8556328ae29))
+
+
 ## v0.2.12 (2026-11-27)
 
 ### Bug Fixes
