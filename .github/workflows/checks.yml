@@ -90,7 +90,7 @@ jobs:
       # advanced-security uploads SARIF and needs security-events: write, which a called
       # workflow cannot hold unless every caller grants it. The findings gate the job and
       # appear as annotations, so the upload buys nothing worth widening the callers for.
-      - uses: zizmorcore/zizmor-action@45d7276c9ca790aabd705e31ca99c6185c3e76dd # v0.8.1
+      - uses: zizmorcore/zizmor-action@1b4550e929643b8b26a62303c6bd64814271a4f1 # v0.9.2
         with:
           advanced-security: false
           annotations: true
