@@ -2,6 +2,15 @@
 
 <!-- version list -->
 
+## v0.2.16 (2026-12-07)
+
+### Bug Fixes
+
+- **deps**: Bump toml from 1.2.1+spec-1.1.0 to 1.2.3+spec-1.1.0
+  ([#65](https://github.com/marcinpsk/agentx-ifstack/pull/65),
+  [`dffcd11`](https://github.com/marcinpsk/agentx-ifstack/commit/dffcd114807e768ea2d990ec83647520393e25a1))
+
+
 ## v0.2.15 (2026-12-06)
 
 ### Bug Fixes
