@@ -2,6 +2,23 @@
 
 <!-- version list -->
 
+## v0.2.17 (2026-12-19)
+
+### Bug Fixes
+
+- **deps**: Bump astral-sh/setup-uv from 10.3.3 to 10.4.0
+  ([#63](https://github.com/marcinpsk/agentx-ifstack/pull/63),
+  [`9b7a52e`](https://github.com/marcinpsk/agentx-ifstack/commit/9b7a52e49176232f6e6ef3bcf40ce6e8a20c7f1a))
+
+- **deps**: Bump rust-toolchain from 1.100.0 to 1.100.1
+  ([#64](https://github.com/marcinpsk/agentx-ifstack/pull/64),
+  [`9a52e0f`](https://github.com/marcinpsk/agentx-ifstack/commit/9a52e0fc568819f6144be3f30b13f6e050d753c0))
+
+- **deps**: Bump serde_json from 1.0.154 to 1.0.157
+  ([#75](https://github.com/marcinpsk/agentx-ifstack/pull/75),
+  [`92dbbb2`](https://github.com/marcinpsk/agentx-ifstack/commit/92dbbb2553d6b9a68e069ba9ea729a36e6ae7fe9))
+
+
 ## v0.2.16 (2026-12-07)
 
 ### Bug Fixes
