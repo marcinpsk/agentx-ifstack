@@ -2,6 +2,15 @@
 
 <!-- version list -->
 
+## v0.2.20 (2026-12-22)
+
+### Bug Fixes
+
+- **deps**: Bump EmbarkStudios/cargo-deny-action from 2.1.4 to 2.1.5
+  ([#71](https://github.com/marcinpsk/agentx-ifstack/pull/71),
+  [`e993215`](https://github.com/marcinpsk/agentx-ifstack/commit/e993215825f3a02dc0e346eed201fde16c71535e))
+
+
 ## v0.2.19 (2026-12-22)
 
 ### Bug Fixes
