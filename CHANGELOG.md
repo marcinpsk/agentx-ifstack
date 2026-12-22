@@ -2,6 +2,15 @@
 
 <!-- version list -->
 
+## v0.2.19 (2026-12-22)
+
+### Bug Fixes
+
+- **deps**: Bump env_logger from 0.11.12 to 0.11.13
+  ([#74](https://github.com/marcinpsk/agentx-ifstack/pull/74),
+  [`041cdcc`](https://github.com/marcinpsk/agentx-ifstack/commit/041cdccbd12f10d4bc5fd363b1e28cec1374e349))
+
+
 ## v0.2.18 (2026-12-22)
 
 ### Bug Fixes
