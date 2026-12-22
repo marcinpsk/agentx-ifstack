@@ -2,6 +2,15 @@
 
 <!-- version list -->
 
+## v0.2.18 (2026-12-22)
+
+### Bug Fixes
+
+- **deps**: Bump serde from 1.0.229 to 1.0.230
+  ([#73](https://github.com/marcinpsk/agentx-ifstack/pull/73),
+  [`15f9ccd`](https://github.com/marcinpsk/agentx-ifstack/commit/15f9ccdc4a606afaaa9da5a68fe2be01c57bf7a4))
+
+
 ## v0.2.17 (2026-12-19)
 
 ### Bug Fixes
