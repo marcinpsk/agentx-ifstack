@@ -1,3 +1,9 @@
+agentx-ifstack (0.2.21-1) unstable; urgency=medium
+
+  * Release 0.2.21. See CHANGELOG.md for the change list.
+
+ -- Marcin Zieba <marcinpsk@gmail.com>  Thu, 24 Dec 2026 09:17:14 +0000
+
 agentx-ifstack (0.2.20-1) unstable; urgency=medium
 
   * Release 0.2.20. See CHANGELOG.md for the change list.

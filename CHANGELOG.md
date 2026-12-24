@@ -2,6 +2,15 @@
 
 <!-- version list -->
 
+## v0.2.21 (2026-12-24)
+
+### Bug Fixes
+
+- **deps**: Bump the codeql group with 2 updates
+  ([#72](https://github.com/marcinpsk/agentx-ifstack/pull/72),
+  [`be5b253`](https://github.com/marcinpsk/agentx-ifstack/commit/be5b2531f0d0ff7670e7e371a5132b66b3813cfd))
+
+
 ## v0.2.20 (2026-12-22)
 
 ### Bug Fixes
