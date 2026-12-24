@@ -2,6 +2,15 @@
 
 <!-- version list -->
 
+## v0.2.22 (2026-12-24)
+
+### Bug Fixes
+
+- **deps**: Bump astral-sh/setup-uv from 10.4.0 to 10.4.2
+  ([#70](https://github.com/marcinpsk/agentx-ifstack/pull/70),
+  [`db7f1c9`](https://github.com/marcinpsk/agentx-ifstack/commit/db7f1c937322c46985593850082612451a1a8e7e))
+
+
 ## v0.2.21 (2026-12-24)
 
 ### Bug Fixes
