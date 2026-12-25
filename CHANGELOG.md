@@ -2,6 +2,15 @@
 
 <!-- version list -->
 
+## v0.2.23 (2026-12-25)
+
+### Bug Fixes
+
+- **deps**: Bump rust-toolchain from 1.100.1 to 1.101.0
+  ([#76](https://github.com/marcinpsk/agentx-ifstack/pull/76),
+  [`190575d`](https://github.com/marcinpsk/agentx-ifstack/commit/190575da444d74d009007af5e789be5c0280191c))
+
+
 ## v0.2.22 (2026-12-24)
 
 ### Bug Fixes
